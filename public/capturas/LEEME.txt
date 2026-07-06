@@ -1,0 +1,21 @@
+Carpeta para las capturas de pantalla de Access.
+
+Guardar acá las imágenes con EXACTAMENTE estos nombres (todo en minúsculas).
+Con el sitio corriendo en modo desarrollo (npm run dev) aparecen solas al
+recargar la página; si se usa npm run build + npm run start, hay que volver
+a ejecutar npm run build después de copiarlas.
+
+- frm-principal.png        (menú principal frm_Principal)
+- f-01-usuarios.png        (F-01 frm_Usuarios)
+- f-02-proveedores.png     (F-02 frm_Proveedores)
+- f-03-servicios.png       (F-03 frm_Servicios)
+- f-04-facturas.png        (F-04 frm_Facturas)
+- f-05-pagos.png           (F-05 frm_Pagos)
+- f-06-metodospago.png     (F-06 frm_MetodosPago)
+- f-07-busqueda.png        (F-07 frm_Busqueda)
+- f-08-reportes.png        (F-08 frm_Reportes, la captura con datos cargados)
+- inf-reporte-usuario.png  (vista preliminar de inf_ReporteUsuario)
+- diagrama-relaciones.png  (ventana Relaciones de Access)
+
+Si alguna imagen está en JPG, cambiar también la extensión en el código
+(lib/site-data.ts y components/sections/*) o convertirla a PNG.

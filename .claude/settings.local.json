@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(which node *)",
+      "Read(//c/Program Files/**)",
+      "PowerShell($env:Path = \"$env:LOCALAPPDATA\\\\Programs\\\\nodejs;$env:Path\"; npm run build; \"exit: $LASTEXITCODE\")"
+    ]
+  }
+}
